@@ -1,58 +1,33 @@
-<picture>
-  <source media="(max-width: 480px)" srcset="./assets/heroes/hero-command-mobile.svg" />
-  <source media="(max-width: 960px)" srcset="./assets/heroes/hero-command-compact.svg" />
-  <img src="./assets/heroes/hero-command-desktop.svg" alt="Choi Jung Mua, a product-minded frontend engineer, shown through a build, verify, and ship workflow" width="100%" />
-</picture>
+# 최정무
 
-**Choi Jung Mua (CJM)** — frontend engineer building durable interfaces for real products.
+웹과 AI 서비스를 만드는 개발자입니다. 문서를 읽고 답하는 AI가 어디서 틀리는지 찾아 고치고, 그 결과를 사람이 확인하는 화면까지 만듭니다.
 
-I focus on responsive product UI, maintainable structure, and practical delivery automation.
+[이력서](https://choijungmua.github.io/resume/) · [chlwjd022@gmail.com](mailto:chlwjd022@gmail.com)
 
-[Launch the interactive 3D system](https://choijungmua.github.io/choijungmua/)
+## 프로젝트
 
-## Selected work
+### [GGPLI](https://ggpli.com) · [소스](https://github.com/choijungmua/03_game)
 
-- **ClickPick** — A map-based community for discovering and sharing places, with posts, profiles, and admin tools. [ClickPick source](https://github.com/ClickPickProject/FrontEnd) · [ClickPick live site](https://clickpick.vercel.app)
-- **ALLIM** — A TypeScript frontend application. [ALLIM source](https://github.com/choijungmua/allim-front)
-- **Contribution Art** — Automated contribution-graph art driven by Git history. [Contribution Art source](https://github.com/choijungmua/contribution-art)
+여러 사람이 한 로비에서 움직이고 대화하는 웹 게임입니다. Next.js와 NestJS, Redis, WebSocket으로 만들었습니다.
 
-<details open>
-<summary>Hero Lab — choose a direction</summary>
+로컬에서 봇 500명을 모은 시험 결과입니다. 전송량을 줄인 대신 이동 지연은 늘었습니다.
 
-Three profile studies use finite self-hosted SVG motion, while Spatial 3D is a pre-rendered vector study; this GitHub-native disclosure is the interaction.
+| | 전 | 후 |
+| --- | --- | --- |
+| 서버 송신량 | 50MB/초 | 15MB/초 |
+| CPU 사용률(한 코어) | 98% | 43% |
+| 이동 지연 p95 | 47ms | 70ms |
 
-**Editorial.** Large type, disciplined rules, and generous space set out a clear interface thesis.
+측정 방법과 설계는 [로비 실시간 동기화 문서](https://github.com/choijungmua/03_game/blob/main/docs/LOBBY-REALTIME.md)에 있습니다.
 
-<img src="./assets/heroes/hero-editorial.svg" alt="Editorial hero study with CJM initials and an interface design thesis" width="100%" />
+### PLAYLINK
 
-**Terminal Session.** A finite session reveals the build, verify, and ship sequence, then settles.
+팀에서 만든 스포츠 매칭 앱입니다. React Native와 Expo로 프로필과 위치, 매칭 화면을 맡았고, 앱 테스터를 관리하는 [Next.js 화면](https://github.com/choijungmua/playlink-tester)을 만들었습니다.
 
-<img src="./assets/heroes/hero-terminal.svg" alt="Terminal session hero study showing a build, verify, and ship sequence" width="100%" />
+### ClickPick
 
-**Product Proof.** Named work takes the lead through three restrained project regions.
+장소를 찾고 공유하는 지도 커뮤니티의 [프론트엔드](https://github.com/ClickPickProject/FrontEnd)입니다.
 
-<img src="./assets/heroes/hero-product-proof.svg" alt="Product proof hero study featuring ClickPick, ALLIM, and Contribution Art" width="100%" />
+## 쓰는 기술
 
-**Systems Instrument.** An illustrative signal path maps structure through verification to release.
-
-<img src="./assets/heroes/hero-live-systems.svg" alt="Systems instrument hero study showing an illustrative build, verify, and ship signal path" width="100%" />
-
-**Spatial 3D.** An isometric vector field connects interface, state, and delivery without implying live controls.
-
-<img src="./assets/heroes/hero-spatial.svg" alt="Spatial 3D hero study connecting interface, state, and delivery as an isometric vector field" width="100%" />
-
-[Open the real-time Spatial 3D study](https://choijungmua.github.io/choijungmua/)
-
-</details>
-
-## Principles
-
-Clear state. Deliberate motion. Product intent. Build, verify, and ship with evidence.
-
-## Contact
-
-[GitHub profile](https://github.com/choijungmua) · [Email](mailto:chlwjd022@gmail.com)
-
----
-
-<sub>Self-hosted profile artwork with no remote image or stats services.</sub>
+TypeScript, React, Next.js, React Native, NestJS, Python, FastAPI, PostgreSQL, Redis, Docker, Vitest, Playwright
